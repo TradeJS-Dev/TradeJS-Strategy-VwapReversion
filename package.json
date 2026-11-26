@@ -1,7 +1,7 @@
 {
   "name": "@tradejs/strategy-vwap-reversion",
   "version": "0.1.2",
-  "description": "Closed-candle UTC-session VWAP mean reversion for TradeJS.",
+  "description": "Looks for price to turn back toward the day’s volume-weighted average price.",
   "keywords": [
     "tradejs",
     "trading",
