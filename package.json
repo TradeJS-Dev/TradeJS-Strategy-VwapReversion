@@ -1,6 +1,6 @@
 {
   "name": "@tradejs/strategy-vwap-reversion",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "description": "Looks for price to turn back toward the day’s volume-weighted average price.",
   "keywords": [
     "tradejs",
